@@ -1,2 +1,2 @@
-# jch.github.io
-Professional portfolio | Yuliana Chaparro | Digital Marketing, Branding, E-commerce &amp; Creative Design.
+# Yuliana Chaparro | Portfolio profesional
+Sitio estático para GitHub Pages.
